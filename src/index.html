@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src blob:; connect-src blob: data:; img-src data: blob:; media-src blob: data:; style-src 'unsafe-inline'; font-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="伸出雙手食指召喚蒼與赫，合掌集氣，向鏡頭一指發射茈。可以先看示範，手勢辨識全程在自己的裝置上完成。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="虛式「茈」 · 雙手結印">
+<meta property="og:description" content="雙手結印、指尖集氣，向鏡頭一指發射茈！開啟網頁就能試玩。">
+<meta property="og:url" content="https://changyi123456.github.io/Purple/">
+<meta property="og:image" content="https://changyi123456.github.io/Purple/preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="兩根食指併攏，蒼與赫匯聚成紫色光球">
+<meta name="twitter:card" content="summary_large_image">
+<title>虛式「茈」 · 雙手結印</title>
+<style>%%CSS%%</style></head>
+<body>
+<main id="stage" data-mode="home">
+ <canvas id="scene" aria-label="雙掌合十，兩根食指併攏朝上，蒼與赫在指尖匯聚成茈"></canvas>
+ <video id="feed" autoplay playsinline muted aria-hidden="true"></video>
+ <div id="shade"></div>
+ <header>
+  <h1><span class="script"><span class="extra">虛</span>式<span class="left">「</span><em>茈</em><span class="right">」</span></span><span class="sub">HOLLOW PURPLE</span></h1>
+  <nav>
+   <button id="sound" aria-label="關閉音效" title="關閉音效" aria-pressed="true"></button>
+   <button id="guide" aria-label="手勢教學" title="手勢教學"></button>
+   <button id="expand" aria-label="全螢幕" title="全螢幕"></button>
+   <button id="exit" hidden aria-label="返回首頁" title="返回首頁"></button>
+  </nav>
+ </header>
+ <section id="start">
+  <div id="tabs" aria-label="手勢預覽">
+   <button data-tab="0"><i></i><b>蒼</b>左手食指</button>
+   <button data-tab="1"><i></i><b>赫</b>右手食指</button>
+   <button data-tab="2" aria-pressed="true"><i></i><b>茈</b>合掌結印</button>
+  </div>
+  <div class="buttons">
+   <button id="camera" class="cut primary"><i></i>開啟鏡頭</button>
+   <button id="demo" class="cut"><i></i>觀看示範</button>
+  </div>
+
+ </section>
+ <section id="controls" hidden>
+  <div id="cue" role="status"></div>
+  <div id="progress"><b></b></div>
+  <div id="actions" hidden>
+   <button id="hold" class="small">一鍵集氣</button>
+   <button id="record" class="small"><i></i><span>錄影</span></button>
+   <a id="save" class="small" hidden download>儲存錄影</a>
+  </div>
+ </section>
+ <div id="message" role="alert" hidden></div>
+</main>
+<dialog id="help" aria-labelledby="instructions">
+ <div class="head"><h2 id="instructions">手勢教學</h2><button id="close" aria-label="關閉教學"></button></div>
+ <div class="body">
+  <div class="poses"><figure><img id="two" alt="左右手的食指分開伸直"><figcaption>雙手分開</figcaption></figure><figure><img id="one" alt="雙掌併攏，兩根食指貼齊向上"><figcaption>合掌結印</figcaption></figure><figure><img id="aim" alt="單手豎起拇指，食指向鏡頭伸直"><figcaption>向前指</figcaption></figure></div>
+  <div class="row"><b>一</b><div><strong>左手蒼，右手赫</strong><p>雙手分開，手腕入鏡。各伸一根食指，其他手指收起。等畫面顯示「蒼、赫就緒」。</p></div></div>
+  <div class="row"><b>二</b><div><strong>合掌結印</strong><p>雙掌合十，兩根食指併攏朝上。紫球出現就會自動集氣，約 0.3 秒可發射，約 2.3 秒集滿。鬆手後保留 8 秒。</p></div></div>
+  <div class="row"><b>三</b><div><strong>單手指向鏡頭</strong><p>看到「發射」就可以出招。任一手豎起拇指，收起另外三指，食指向鏡頭一指。稍微斜一點也可以。集氣越久，爆發越強。</p></div></div>
+  <p>合掌抓不到？點「一鍵集氣」後照樣能用手勢發射。也可以點「發射」或按空白鍵。長按集氣鍵或空白鍵，放開就發射。按 Esc 返回。</p>
+  <label class="switch"><input type="checkbox" id="pull">也允許兩手伸食指往兩側拉開發射</label>
+  <label class="switch"><input type="checkbox" id="calm">柔和模式，降低亮度與動態</label>
+  <p>影像只在本機處理。錄影僅保存合成畫面和風聲，不使用麥克風。離開前請先儲存錄影。</p>
+  <div class="end"><button id="license">素材與授權</button><button class="small" id="okay">知道了</button></div>
+ </div>
+</dialog>
+<script type="application/json" id="assets">%%ASSETS%%</script>
+<script>%%JS%%</script>
+</body></html>

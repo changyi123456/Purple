@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.task binary
+*.wasm binary
+*.bin binary
+*.png binary
+*.jpg binary
+*.mp3 binary
+/index.html -diff linguist-generated=true
+/vendor/** -text linguist-vendored=true
